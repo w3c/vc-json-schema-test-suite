@@ -24,16 +24,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "D7gdxb43E68-TNT6rJJxr",
+              "parent": "7850wcHXmYrSIuMeJpa1d",
               "ctx": null,
-              "_testId": "urn:uuid:2aead4fa-734c-4422-839f-2855ea6b7c21",
+              "_testId": "urn:uuid:f8b490f9-f0d9-4285-b4f8-94bdfd58634f",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 196,
+                "_idleStart": 153,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -42,7 +42,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
               },
-              "duration": 219,
+              "duration": 211,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -67,16 +67,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "D7gdxb43E68-TNT6rJJxr",
+              "parent": "7850wcHXmYrSIuMeJpa1d",
               "ctx": null,
-              "_testId": "urn:uuid:7c965a40-e465-47cd-a794-3e7ea41a2ed8",
+              "_testId": "urn:uuid:47d234ee-abaf-43ed-819f-ee1d4dff6a79",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 415,
+                "_idleStart": 364,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -85,7 +85,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 The type property MUST be JsonSchema."
               },
-              "duration": 216,
+              "duration": 208,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -110,9 +110,9 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "D7gdxb43E68-TNT6rJJxr",
+              "parent": "7850wcHXmYrSIuMeJpa1d",
               "ctx": null,
-              "_testId": "urn:uuid:0add10cb-d3cf-4189-a2f7-2c196579bd3a",
+              "_testId": "urn:uuid:a59e7bb1-cd9b-4bad-99ce-1558b248ba7d",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -135,16 +135,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "D7gdxb43E68-TNT6rJJxr",
+              "parent": "7850wcHXmYrSIuMeJpa1d",
               "ctx": null,
-              "_testId": "urn:uuid:23cfe2ee-1e67-4367-bba9-3961b7b054d8",
+              "_testId": "urn:uuid:4af34544-923e-4c26-a820-10df702396ee",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 633,
+                "_idleStart": 572,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -153,7 +153,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
               },
-              "duration": 249,
+              "duration": 234,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -178,16 +178,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "D7gdxb43E68-TNT6rJJxr",
+              "parent": "7850wcHXmYrSIuMeJpa1d",
               "ctx": null,
-              "_testId": "urn:uuid:7a842b78-806e-415d-851e-121a527502b1",
+              "_testId": "urn:uuid:f0832e8c-95a7-48e3-bed8-652761855cd1",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 881,
+                "_idleStart": 805,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -196,7 +196,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
               },
-              "duration": 218,
+              "duration": 203,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -221,16 +221,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "D7gdxb43E68-TNT6rJJxr",
+              "parent": "7850wcHXmYrSIuMeJpa1d",
               "ctx": null,
-              "_testId": "urn:uuid:b8665e15-5f81-491a-9987-97e96e2b9316",
+              "_testId": "urn:uuid:8d33da40-0d4e-4edf-ac6f-7cdb60d9b743",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1099,
+                "_idleStart": 1010,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -239,7 +239,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 184,
+              "duration": 179,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -264,16 +264,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "D7gdxb43E68-TNT6rJJxr",
+              "parent": "7850wcHXmYrSIuMeJpa1d",
               "ctx": null,
-              "_testId": "urn:uuid:42299b42-2ec0-4827-a9c4-1fa099eadc8c",
+              "_testId": "urn:uuid:faa07aaa-db10-400e-b0e2-a043a0c25b2e",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1284,
+                "_idleStart": 1190,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -282,7 +282,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 185,
+              "duration": 179,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -307,16 +307,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "D7gdxb43E68-TNT6rJJxr",
+              "parent": "7850wcHXmYrSIuMeJpa1d",
               "ctx": null,
-              "_testId": "urn:uuid:b520148f-9294-46a1-bf57-d9fd6e104869",
+              "_testId": "urn:uuid:8d7d3425-7a55-4518-b986-36d27bb79666",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1483,
+                "_idleStart": 1368,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -325,7 +325,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 198,
+              "duration": 178,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -351,9 +351,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "PAZjjyKVtd2K6VX6mzVpy",
+          "parent": "1-6BxhY2Ry59gbI4vjTxH",
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "_testId": "urn:uuid:3e2d7d3d-092c-4005-91d0-e146cd2dcccd"
+          "_testId": "urn:uuid:13a022ca-4239-45ec-857e-bcf0e6d7a434"
         }
       ],
       "tests": [
@@ -370,16 +370,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "D7gdxb43E68-TNT6rJJxr",
+          "parent": "7850wcHXmYrSIuMeJpa1d",
           "ctx": null,
-          "_testId": "urn:uuid:2aead4fa-734c-4422-839f-2855ea6b7c21",
+          "_testId": "urn:uuid:f8b490f9-f0d9-4285-b4f8-94bdfd58634f",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 196,
+            "_idleStart": 153,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -388,7 +388,7 @@
             "columnId": "tbd",
             "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
           },
-          "duration": 219,
+          "duration": 211,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -413,16 +413,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "D7gdxb43E68-TNT6rJJxr",
+          "parent": "7850wcHXmYrSIuMeJpa1d",
           "ctx": null,
-          "_testId": "urn:uuid:7c965a40-e465-47cd-a794-3e7ea41a2ed8",
+          "_testId": "urn:uuid:47d234ee-abaf-43ed-819f-ee1d4dff6a79",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 415,
+            "_idleStart": 364,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -431,7 +431,7 @@
             "columnId": "tbd",
             "rowId": "2.1 The type property MUST be JsonSchema."
           },
-          "duration": 216,
+          "duration": 208,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -456,9 +456,9 @@
           "_currentRetry": 0,
           "pending": true,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "D7gdxb43E68-TNT6rJJxr",
+          "parent": "7850wcHXmYrSIuMeJpa1d",
           "ctx": null,
-          "_testId": "urn:uuid:0add10cb-d3cf-4189-a2f7-2c196579bd3a",
+          "_testId": "urn:uuid:a59e7bb1-cd9b-4bad-99ce-1558b248ba7d",
           "_events": {},
           "_eventsCount": 1,
           "cell": {
@@ -481,16 +481,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "D7gdxb43E68-TNT6rJJxr",
+          "parent": "7850wcHXmYrSIuMeJpa1d",
           "ctx": null,
-          "_testId": "urn:uuid:23cfe2ee-1e67-4367-bba9-3961b7b054d8",
+          "_testId": "urn:uuid:4af34544-923e-4c26-a820-10df702396ee",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 633,
+            "_idleStart": 572,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -499,7 +499,7 @@
             "columnId": "tbd",
             "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
           },
-          "duration": 249,
+          "duration": 234,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -524,16 +524,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "D7gdxb43E68-TNT6rJJxr",
+          "parent": "7850wcHXmYrSIuMeJpa1d",
           "ctx": null,
-          "_testId": "urn:uuid:7a842b78-806e-415d-851e-121a527502b1",
+          "_testId": "urn:uuid:f0832e8c-95a7-48e3-bed8-652761855cd1",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 881,
+            "_idleStart": 805,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -542,7 +542,7 @@
             "columnId": "tbd",
             "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
           },
-          "duration": 218,
+          "duration": 203,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -567,16 +567,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "D7gdxb43E68-TNT6rJJxr",
+          "parent": "7850wcHXmYrSIuMeJpa1d",
           "ctx": null,
-          "_testId": "urn:uuid:b8665e15-5f81-491a-9987-97e96e2b9316",
+          "_testId": "urn:uuid:8d33da40-0d4e-4edf-ac6f-7cdb60d9b743",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1099,
+            "_idleStart": 1010,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -585,7 +585,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 184,
+          "duration": 179,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -610,16 +610,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "D7gdxb43E68-TNT6rJJxr",
+          "parent": "7850wcHXmYrSIuMeJpa1d",
           "ctx": null,
-          "_testId": "urn:uuid:42299b42-2ec0-4827-a9c4-1fa099eadc8c",
+          "_testId": "urn:uuid:faa07aaa-db10-400e-b0e2-a043a0c25b2e",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1284,
+            "_idleStart": 1190,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -628,7 +628,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 185,
+          "duration": 179,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -653,16 +653,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "D7gdxb43E68-TNT6rJJxr",
+          "parent": "7850wcHXmYrSIuMeJpa1d",
           "ctx": null,
-          "_testId": "urn:uuid:b520148f-9294-46a1-bf57-d9fd6e104869",
+          "_testId": "urn:uuid:8d7d3425-7a55-4518-b986-36d27bb79666",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1483,
+            "_idleStart": 1368,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -671,7 +671,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 198,
+          "duration": 178,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -697,7 +697,7 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "04tRuLWUI4-SG9rwWzBtG",
+      "parent": "fp1lThyBYSsgPjTbwXcBh",
       "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
       "matrix": true,
       "report": true,
@@ -706,7 +706,7 @@
       ],
       "rowLabel": "Test Name",
       "columnLabel": "Implementation",
-      "_testId": "urn:uuid:d4938850-2447-4f0c-afde-1d9392d341ed"
+      "_testId": "urn:uuid:6460603f-fbc3-46f6-ab0f-7296497bb57f"
     },
     {
       "title": "JsonSchema – JSON Schema 2020-12",
@@ -730,16 +730,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "xSMMAmruepfqu0Sc2gFFr",
+              "parent": "8xiDPqnPp2Vv1CCrG2c8g",
               "ctx": null,
-              "_testId": "urn:uuid:2b123234-b58e-461d-9056-5a5f25cb7111",
+              "_testId": "urn:uuid:eefd8e8d-5816-4a88-95e1-6e7ee076ca60",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1667,
+                "_idleStart": 1549,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -748,7 +748,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
               },
-              "duration": 219,
+              "duration": 208,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -773,16 +773,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "xSMMAmruepfqu0Sc2gFFr",
+              "parent": "8xiDPqnPp2Vv1CCrG2c8g",
               "ctx": null,
-              "_testId": "urn:uuid:76e42f0b-bff6-490b-83bb-88ca5b4ce025",
+              "_testId": "urn:uuid:d2c82c57-9273-4893-8888-b08463b16c76",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1885,
+                "_idleStart": 1756,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -791,7 +791,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 The type property MUST be JsonSchema."
               },
-              "duration": 217,
+              "duration": 206,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -816,9 +816,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "xSMMAmruepfqu0Sc2gFFr",
+              "parent": "8xiDPqnPp2Vv1CCrG2c8g",
               "ctx": null,
-              "_testId": "urn:uuid:552a1d25-9472-45cf-899f-c79053cb49c5",
+              "_testId": "urn:uuid:8c99051e-381d-4be8-b925-bdd6f801ec92",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -842,16 +842,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "xSMMAmruepfqu0Sc2gFFr",
+              "parent": "8xiDPqnPp2Vv1CCrG2c8g",
               "ctx": null,
-              "_testId": "urn:uuid:1c3bbb13-1397-4a6d-bbdc-a0739195966e",
+              "_testId": "urn:uuid:e6c7a94a-895b-4931-82b3-e913c08c6962",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2103,
+                "_idleStart": 1963,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -860,7 +860,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
               },
-              "duration": 246,
+              "duration": 234,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -885,16 +885,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "xSMMAmruepfqu0Sc2gFFr",
+              "parent": "8xiDPqnPp2Vv1CCrG2c8g",
               "ctx": null,
-              "_testId": "urn:uuid:25ac02ee-138e-465d-a84e-209e1dc2cc4e",
+              "_testId": "urn:uuid:c10bc1f8-5af3-4e8d-b90c-1c183b1a31ce",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2351,
+                "_idleStart": 2197,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -903,7 +903,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
               },
-              "duration": 216,
+              "duration": 205,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -928,16 +928,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "xSMMAmruepfqu0Sc2gFFr",
+              "parent": "8xiDPqnPp2Vv1CCrG2c8g",
               "ctx": null,
-              "_testId": "urn:uuid:04ed0189-b818-4496-be53-82b434deb1b3",
+              "_testId": "urn:uuid:72fac00e-896b-4546-8928-abfc4d12fe37",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2570,
+                "_idleStart": 2403,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -946,7 +946,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 186,
+              "duration": 179,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -971,16 +971,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "xSMMAmruepfqu0Sc2gFFr",
+              "parent": "8xiDPqnPp2Vv1CCrG2c8g",
               "ctx": null,
-              "_testId": "urn:uuid:8d1b740e-2652-4c27-801c-da6d9c93b2bc",
+              "_testId": "urn:uuid:c83e70bf-c9ec-465b-9a9a-5937801f11f2",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2754,
+                "_idleStart": 2582,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -989,7 +989,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 183,
+              "duration": 179,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1014,16 +1014,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "xSMMAmruepfqu0Sc2gFFr",
+              "parent": "8xiDPqnPp2Vv1CCrG2c8g",
               "ctx": null,
-              "_testId": "urn:uuid:b693cc54-289d-4144-8def-186dc3dc415a",
+              "_testId": "urn:uuid:0f6f30c7-3cf7-4502-bf84-10b6425a015f",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2938,
+                "_idleStart": 2759,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1032,7 +1032,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 183,
+              "duration": 176,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1058,9 +1058,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "WWMDbseXmwrjb6LM2AVDl",
+          "parent": "qtvoo0iYCcJouJi861Li_",
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "_testId": "urn:uuid:de2482be-7f45-451e-a673-f3d859bae99b"
+          "_testId": "urn:uuid:e5bf5c39-678f-4436-9021-3ca0a1db24c8"
         }
       ],
       "tests": [
@@ -1077,16 +1077,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "xSMMAmruepfqu0Sc2gFFr",
+          "parent": "8xiDPqnPp2Vv1CCrG2c8g",
           "ctx": null,
-          "_testId": "urn:uuid:2b123234-b58e-461d-9056-5a5f25cb7111",
+          "_testId": "urn:uuid:eefd8e8d-5816-4a88-95e1-6e7ee076ca60",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1667,
+            "_idleStart": 1549,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1095,7 +1095,7 @@
             "columnId": "tbd",
             "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
           },
-          "duration": 219,
+          "duration": 208,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1120,16 +1120,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "xSMMAmruepfqu0Sc2gFFr",
+          "parent": "8xiDPqnPp2Vv1CCrG2c8g",
           "ctx": null,
-          "_testId": "urn:uuid:76e42f0b-bff6-490b-83bb-88ca5b4ce025",
+          "_testId": "urn:uuid:d2c82c57-9273-4893-8888-b08463b16c76",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 1885,
+            "_idleStart": 1756,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1138,7 +1138,7 @@
             "columnId": "tbd",
             "rowId": "2.1 The type property MUST be JsonSchema."
           },
-          "duration": 217,
+          "duration": 206,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1163,9 +1163,9 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "xSMMAmruepfqu0Sc2gFFr",
+          "parent": "8xiDPqnPp2Vv1CCrG2c8g",
           "ctx": null,
-          "_testId": "urn:uuid:552a1d25-9472-45cf-899f-c79053cb49c5",
+          "_testId": "urn:uuid:8c99051e-381d-4be8-b925-bdd6f801ec92",
           "_events": {},
           "_eventsCount": 1,
           "cell": {
@@ -1189,16 +1189,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "xSMMAmruepfqu0Sc2gFFr",
+          "parent": "8xiDPqnPp2Vv1CCrG2c8g",
           "ctx": null,
-          "_testId": "urn:uuid:1c3bbb13-1397-4a6d-bbdc-a0739195966e",
+          "_testId": "urn:uuid:e6c7a94a-895b-4931-82b3-e913c08c6962",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 2103,
+            "_idleStart": 1963,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1207,7 +1207,7 @@
             "columnId": "tbd",
             "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
           },
-          "duration": 246,
+          "duration": 234,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1232,16 +1232,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "xSMMAmruepfqu0Sc2gFFr",
+          "parent": "8xiDPqnPp2Vv1CCrG2c8g",
           "ctx": null,
-          "_testId": "urn:uuid:25ac02ee-138e-465d-a84e-209e1dc2cc4e",
+          "_testId": "urn:uuid:c10bc1f8-5af3-4e8d-b90c-1c183b1a31ce",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 2351,
+            "_idleStart": 2197,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1250,7 +1250,7 @@
             "columnId": "tbd",
             "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
           },
-          "duration": 216,
+          "duration": 205,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1275,16 +1275,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "xSMMAmruepfqu0Sc2gFFr",
+          "parent": "8xiDPqnPp2Vv1CCrG2c8g",
           "ctx": null,
-          "_testId": "urn:uuid:04ed0189-b818-4496-be53-82b434deb1b3",
+          "_testId": "urn:uuid:72fac00e-896b-4546-8928-abfc4d12fe37",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 2570,
+            "_idleStart": 2403,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1293,7 +1293,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 186,
+          "duration": 179,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1318,16 +1318,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "xSMMAmruepfqu0Sc2gFFr",
+          "parent": "8xiDPqnPp2Vv1CCrG2c8g",
           "ctx": null,
-          "_testId": "urn:uuid:8d1b740e-2652-4c27-801c-da6d9c93b2bc",
+          "_testId": "urn:uuid:c83e70bf-c9ec-465b-9a9a-5937801f11f2",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 2754,
+            "_idleStart": 2582,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1336,7 +1336,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 183,
+          "duration": 179,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1361,16 +1361,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "xSMMAmruepfqu0Sc2gFFr",
+          "parent": "8xiDPqnPp2Vv1CCrG2c8g",
           "ctx": null,
-          "_testId": "urn:uuid:b693cc54-289d-4144-8def-186dc3dc415a",
+          "_testId": "urn:uuid:0f6f30c7-3cf7-4502-bf84-10b6425a015f",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 2938,
+            "_idleStart": 2759,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1379,7 +1379,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 183,
+          "duration": 176,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1405,7 +1405,7 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "04tRuLWUI4-SG9rwWzBtG",
+      "parent": "fp1lThyBYSsgPjTbwXcBh",
       "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
       "matrix": true,
       "report": true,
@@ -1414,7 +1414,7 @@
       ],
       "rowLabel": "Test Name",
       "columnLabel": "Implementation",
-      "_testId": "urn:uuid:6696693c-62ce-43d9-8288-e8939a9099e4"
+      "_testId": "urn:uuid:dbdf9fe0-f74b-4cb3-8917-10ce4a8cdfcf"
     },
     {
       "title": "JsonSchema – JSON Schema Draft-7",
@@ -1438,16 +1438,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "ueonjcaCiWpeRL3Zra8rZ",
+              "parent": "B_F4ufbd_A0dcAG21ikLY",
               "ctx": null,
-              "_testId": "urn:uuid:7bd28541-d39a-48f0-9801-882b8fc2206f",
+              "_testId": "urn:uuid:b37e2459-20bc-4cac-bac1-47978e40d9a4",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3121,
+                "_idleStart": 2936,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1456,7 +1456,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
               },
-              "duration": 223,
+              "duration": 203,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1481,16 +1481,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "ueonjcaCiWpeRL3Zra8rZ",
+              "parent": "B_F4ufbd_A0dcAG21ikLY",
               "ctx": null,
-              "_testId": "urn:uuid:f9249ae0-8685-4dbf-89b2-f5ed03610ebc",
+              "_testId": "urn:uuid:6b6e289a-c385-430b-a8de-0774eda9b839",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3344,
+                "_idleStart": 3140,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1499,7 +1499,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 The type property MUST be JsonSchema."
               },
-              "duration": 213,
+              "duration": 204,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1524,9 +1524,9 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "ueonjcaCiWpeRL3Zra8rZ",
+              "parent": "B_F4ufbd_A0dcAG21ikLY",
               "ctx": null,
-              "_testId": "urn:uuid:f50668d4-752e-4ed6-b8ae-c9c97e1ab07c",
+              "_testId": "urn:uuid:e2dc1a1e-b7dc-4a23-a942-c272ca00bc72",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1549,16 +1549,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "ueonjcaCiWpeRL3Zra8rZ",
+              "parent": "B_F4ufbd_A0dcAG21ikLY",
               "ctx": null,
-              "_testId": "urn:uuid:80a6d0ff-66ae-4433-aa70-aacd445ff806",
+              "_testId": "urn:uuid:2455a5aa-df8a-4410-aa15-536e72ea5b6e",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3558,
+                "_idleStart": 3345,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1567,7 +1567,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
               },
-              "duration": 244,
+              "duration": 232,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1592,16 +1592,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "ueonjcaCiWpeRL3Zra8rZ",
+              "parent": "B_F4ufbd_A0dcAG21ikLY",
               "ctx": null,
-              "_testId": "urn:uuid:67508bda-a987-499f-829d-0c2c44cba806",
+              "_testId": "urn:uuid:4e6789bf-2177-49e9-8158-fe175eed0f38",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3808,
+                "_idleStart": 3579,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1610,7 +1610,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
               },
-              "duration": 218,
+              "duration": 206,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1635,16 +1635,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "ueonjcaCiWpeRL3Zra8rZ",
+              "parent": "B_F4ufbd_A0dcAG21ikLY",
               "ctx": null,
-              "_testId": "urn:uuid:b9e0d524-f754-4729-8edc-7ec5001b4a68",
+              "_testId": "urn:uuid:0f8b6213-6ee2-4f90-857d-4f851e8fb4ec",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4033,
+                "_idleStart": 3791,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1653,7 +1653,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 193,
+              "duration": 185,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1678,16 +1678,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "ueonjcaCiWpeRL3Zra8rZ",
+              "parent": "B_F4ufbd_A0dcAG21ikLY",
               "ctx": null,
-              "_testId": "urn:uuid:0739d4b4-e69d-4778-9808-5a25d3f5daeb",
+              "_testId": "urn:uuid:d2bc6c83-657c-44ff-963b-b3eb6ed32420",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4215,
+                "_idleStart": 3968,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1696,7 +1696,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 182,
+              "duration": 176,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1721,16 +1721,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-              "parent": "ueonjcaCiWpeRL3Zra8rZ",
+              "parent": "B_F4ufbd_A0dcAG21ikLY",
               "ctx": null,
-              "_testId": "urn:uuid:9eeda885-5585-4c8c-8d37-fe2811b5a9da",
+              "_testId": "urn:uuid:91eda137-7190-4323-baf2-3891878c7042",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4400,
+                "_idleStart": 4145,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1739,7 +1739,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 184,
+              "duration": 177,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1765,9 +1765,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "a608NRB6ouJXbURQvgcA9",
+          "parent": "2ItNUtT9TFrJoC0zuKREw",
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "_testId": "urn:uuid:3fd405e9-fe42-4b85-a141-3849a688d8ff"
+          "_testId": "urn:uuid:98f6e8e6-e856-4e13-bca3-964cdbce12e8"
         }
       ],
       "tests": [
@@ -1784,16 +1784,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "ueonjcaCiWpeRL3Zra8rZ",
+          "parent": "B_F4ufbd_A0dcAG21ikLY",
           "ctx": null,
-          "_testId": "urn:uuid:7bd28541-d39a-48f0-9801-882b8fc2206f",
+          "_testId": "urn:uuid:b37e2459-20bc-4cac-bac1-47978e40d9a4",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 3121,
+            "_idleStart": 2936,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1802,7 +1802,7 @@
             "columnId": "tbd",
             "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
           },
-          "duration": 223,
+          "duration": 203,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1827,16 +1827,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "ueonjcaCiWpeRL3Zra8rZ",
+          "parent": "B_F4ufbd_A0dcAG21ikLY",
           "ctx": null,
-          "_testId": "urn:uuid:f9249ae0-8685-4dbf-89b2-f5ed03610ebc",
+          "_testId": "urn:uuid:6b6e289a-c385-430b-a8de-0774eda9b839",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 3344,
+            "_idleStart": 3140,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1845,7 +1845,7 @@
             "columnId": "tbd",
             "rowId": "2.1 The type property MUST be JsonSchema."
           },
-          "duration": 213,
+          "duration": 204,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1870,9 +1870,9 @@
           "_currentRetry": 0,
           "pending": true,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "ueonjcaCiWpeRL3Zra8rZ",
+          "parent": "B_F4ufbd_A0dcAG21ikLY",
           "ctx": null,
-          "_testId": "urn:uuid:f50668d4-752e-4ed6-b8ae-c9c97e1ab07c",
+          "_testId": "urn:uuid:e2dc1a1e-b7dc-4a23-a942-c272ca00bc72",
           "_events": {},
           "_eventsCount": 1,
           "cell": {
@@ -1895,16 +1895,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "ueonjcaCiWpeRL3Zra8rZ",
+          "parent": "B_F4ufbd_A0dcAG21ikLY",
           "ctx": null,
-          "_testId": "urn:uuid:80a6d0ff-66ae-4433-aa70-aacd445ff806",
+          "_testId": "urn:uuid:2455a5aa-df8a-4410-aa15-536e72ea5b6e",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 3558,
+            "_idleStart": 3345,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1913,7 +1913,7 @@
             "columnId": "tbd",
             "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
           },
-          "duration": 244,
+          "duration": 232,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1938,16 +1938,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "ueonjcaCiWpeRL3Zra8rZ",
+          "parent": "B_F4ufbd_A0dcAG21ikLY",
           "ctx": null,
-          "_testId": "urn:uuid:67508bda-a987-499f-829d-0c2c44cba806",
+          "_testId": "urn:uuid:4e6789bf-2177-49e9-8158-fe175eed0f38",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 3808,
+            "_idleStart": 3579,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1956,7 +1956,7 @@
             "columnId": "tbd",
             "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
           },
-          "duration": 218,
+          "duration": 206,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -1981,16 +1981,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "ueonjcaCiWpeRL3Zra8rZ",
+          "parent": "B_F4ufbd_A0dcAG21ikLY",
           "ctx": null,
-          "_testId": "urn:uuid:b9e0d524-f754-4729-8edc-7ec5001b4a68",
+          "_testId": "urn:uuid:0f8b6213-6ee2-4f90-857d-4f851e8fb4ec",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 4033,
+            "_idleStart": 3791,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -1999,7 +1999,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 193,
+          "duration": 185,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2024,16 +2024,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "ueonjcaCiWpeRL3Zra8rZ",
+          "parent": "B_F4ufbd_A0dcAG21ikLY",
           "ctx": null,
-          "_testId": "urn:uuid:0739d4b4-e69d-4778-9808-5a25d3f5daeb",
+          "_testId": "urn:uuid:d2bc6c83-657c-44ff-963b-b3eb6ed32420",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 4215,
+            "_idleStart": 3968,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2042,7 +2042,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 182,
+          "duration": 176,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2067,16 +2067,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
-          "parent": "ueonjcaCiWpeRL3Zra8rZ",
+          "parent": "B_F4ufbd_A0dcAG21ikLY",
           "ctx": null,
-          "_testId": "urn:uuid:9eeda885-5585-4c8c-8d37-fe2811b5a9da",
+          "_testId": "urn:uuid:91eda137-7190-4323-baf2-3891878c7042",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 4400,
+            "_idleStart": 4145,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2085,7 +2085,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 184,
+          "duration": 177,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2111,7 +2111,7 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "04tRuLWUI4-SG9rwWzBtG",
+      "parent": "fp1lThyBYSsgPjTbwXcBh",
       "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschema.js",
       "matrix": true,
       "report": true,
@@ -2120,7 +2120,7 @@
       ],
       "rowLabel": "Test Name",
       "columnLabel": "Implementation",
-      "_testId": "urn:uuid:7e47b309-07ee-4a8f-ad6d-c8dc613b8404"
+      "_testId": "urn:uuid:84649866-240a-4ea6-aafa-8a1a621f7c15"
     },
     {
       "title": "JsonSchemaCredential – JSON Schema 2019-09",
@@ -2144,16 +2144,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:4e1047f7-367a-4511-9f3f-de2a53885b72",
+              "_testId": "urn:uuid:5c79844f-eefd-4c02-8acc-ae4d75cc396c",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4590,
+                "_idleStart": 4325,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2162,7 +2162,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
               },
-              "duration": 222,
+              "duration": 205,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2187,16 +2187,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:27003639-2383-4b38-b25a-06e7e1d8b9e7",
+              "_testId": "urn:uuid:a6d913a7-f503-419f-a374-95ae6cb9c736",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4809,
+                "_idleStart": 4529,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2205,7 +2205,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 The type property MUST be JsonSchemaCredential."
               },
-              "duration": 219,
+              "duration": 206,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2230,16 +2230,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:2e9ded02-c635-4274-af2c-1b95463b61d5",
+              "_testId": "urn:uuid:e2ff4aaf-ca0a-434a-a9c0-254e9b204aac",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5024,
+                "_idleStart": 4736,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2248,7 +2248,7 @@
                 "columnId": "tbd",
                 "rowId": "2.2 The credentialSubject property MUST contain two properties: type - the value of which MUST be JsonSchema; jsonSchema - an object which contains a valid JSON Schema"
               },
-              "duration": 278,
+              "duration": 257,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2273,16 +2273,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:8990aa46-51a6-4145-b085-3fd8ccd969e0",
+              "_testId": "urn:uuid:fc58b63b-1527-4f76-9738-d81819271920",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5303,
+                "_idleStart": 4994,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2291,7 +2291,7 @@
                 "columnId": "tbd",
                 "rowId": "2.2 The value of the credentialSchema property MUST always be set to [known json schema]"
               },
-              "duration": 215,
+              "duration": 206,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2316,9 +2316,9 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:598c7c77-f10e-4552-a01a-7797d3641ed9",
+              "_testId": "urn:uuid:8803c137-1ee2-4cf1-8876-b9f0df5008f4",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2329,7 +2329,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5487,
+                "_idleStart": 5173,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2350,16 +2350,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:22137429-a718-4a28-94ce-6be75ea2b7d7",
+              "_testId": "urn:uuid:13ad33ca-9dd1-42d9-aea3-dc61c39b4bf9",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5519,
+                "_idleStart": 5201,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2368,7 +2368,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
               },
-              "duration": 257,
+              "duration": 233,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2393,16 +2393,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:e84c74cc-76b8-4958-bf17-2543ff49cb58",
+              "_testId": "urn:uuid:a763ce26-b575-4ef0-992c-29f1d90751d9",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5776,
+                "_idleStart": 5434,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2411,7 +2411,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
               },
-              "duration": 212,
+              "duration": 207,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2436,16 +2436,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:8b7e5316-117a-47f3-8220-63acfaae0118",
+              "_testId": "urn:uuid:2196c223-e57e-4e60-8fdd-39388eb5573f",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5992,
+                "_idleStart": 5641,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2454,7 +2454,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 186,
+              "duration": 179,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2479,16 +2479,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:49832ae2-5b94-479e-b0ec-9d55af40d48d",
+              "_testId": "urn:uuid:a3109ec3-845a-46d5-ab98-f1749ee88334",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6179,
+                "_idleStart": 5817,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2497,7 +2497,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 187,
+              "duration": 176,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2522,16 +2522,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "0xRAydyx_THUSXCvZswny",
+              "parent": "KvDNDceLj_QItpSwdSxkL",
               "ctx": null,
-              "_testId": "urn:uuid:af2d5d8a-8fab-43b9-9e37-a22643875147",
+              "_testId": "urn:uuid:c6825bdc-8682-48b7-8b1a-edc4f5ce4b12",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6361,
+                "_idleStart": 5996,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2540,7 +2540,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 182,
+              "duration": 179,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2566,9 +2566,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "ID4hcbs7qkAEN9IKxaU5Y",
+          "parent": "AlwWRuOV69j2gMujn0Abe",
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "_testId": "urn:uuid:51f67b5d-1c01-468f-bf0c-3cd253cbe434"
+          "_testId": "urn:uuid:7dc36532-b538-4920-814c-b5ea9e694c2a"
         }
       ],
       "tests": [
@@ -2585,16 +2585,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:4e1047f7-367a-4511-9f3f-de2a53885b72",
+          "_testId": "urn:uuid:5c79844f-eefd-4c02-8acc-ae4d75cc396c",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 4590,
+            "_idleStart": 4325,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2603,7 +2603,7 @@
             "columnId": "tbd",
             "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
           },
-          "duration": 222,
+          "duration": 205,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2628,16 +2628,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:27003639-2383-4b38-b25a-06e7e1d8b9e7",
+          "_testId": "urn:uuid:a6d913a7-f503-419f-a374-95ae6cb9c736",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 4809,
+            "_idleStart": 4529,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2646,7 +2646,7 @@
             "columnId": "tbd",
             "rowId": "2.1 The type property MUST be JsonSchemaCredential."
           },
-          "duration": 219,
+          "duration": 206,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2671,16 +2671,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:2e9ded02-c635-4274-af2c-1b95463b61d5",
+          "_testId": "urn:uuid:e2ff4aaf-ca0a-434a-a9c0-254e9b204aac",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 5024,
+            "_idleStart": 4736,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2689,7 +2689,7 @@
             "columnId": "tbd",
             "rowId": "2.2 The credentialSubject property MUST contain two properties: type - the value of which MUST be JsonSchema; jsonSchema - an object which contains a valid JSON Schema"
           },
-          "duration": 278,
+          "duration": 257,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2714,16 +2714,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:8990aa46-51a6-4145-b085-3fd8ccd969e0",
+          "_testId": "urn:uuid:fc58b63b-1527-4f76-9738-d81819271920",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 5303,
+            "_idleStart": 4994,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2732,7 +2732,7 @@
             "columnId": "tbd",
             "rowId": "2.2 The value of the credentialSchema property MUST always be set to [known json schema]"
           },
-          "duration": 215,
+          "duration": 206,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2757,9 +2757,9 @@
           "_currentRetry": 0,
           "pending": true,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:598c7c77-f10e-4552-a01a-7797d3641ed9",
+          "_testId": "urn:uuid:8803c137-1ee2-4cf1-8876-b9f0df5008f4",
           "_events": {},
           "_eventsCount": 1,
           "cell": {
@@ -2770,7 +2770,7 @@
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 5487,
+            "_idleStart": 5173,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2791,16 +2791,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:22137429-a718-4a28-94ce-6be75ea2b7d7",
+          "_testId": "urn:uuid:13ad33ca-9dd1-42d9-aea3-dc61c39b4bf9",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 5519,
+            "_idleStart": 5201,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2809,7 +2809,7 @@
             "columnId": "tbd",
             "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
           },
-          "duration": 257,
+          "duration": 233,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2834,16 +2834,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:e84c74cc-76b8-4958-bf17-2543ff49cb58",
+          "_testId": "urn:uuid:a763ce26-b575-4ef0-992c-29f1d90751d9",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 5776,
+            "_idleStart": 5434,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2852,7 +2852,7 @@
             "columnId": "tbd",
             "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
           },
-          "duration": 212,
+          "duration": 207,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2877,16 +2877,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:8b7e5316-117a-47f3-8220-63acfaae0118",
+          "_testId": "urn:uuid:2196c223-e57e-4e60-8fdd-39388eb5573f",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 5992,
+            "_idleStart": 5641,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2895,7 +2895,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 186,
+          "duration": 179,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2920,16 +2920,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:49832ae2-5b94-479e-b0ec-9d55af40d48d",
+          "_testId": "urn:uuid:a3109ec3-845a-46d5-ab98-f1749ee88334",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 6179,
+            "_idleStart": 5817,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2938,7 +2938,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 187,
+          "duration": 176,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -2963,16 +2963,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "0xRAydyx_THUSXCvZswny",
+          "parent": "KvDNDceLj_QItpSwdSxkL",
           "ctx": null,
-          "_testId": "urn:uuid:af2d5d8a-8fab-43b9-9e37-a22643875147",
+          "_testId": "urn:uuid:c6825bdc-8682-48b7-8b1a-edc4f5ce4b12",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 6361,
+            "_idleStart": 5996,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -2981,7 +2981,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 182,
+          "duration": 179,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3007,7 +3007,7 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "04tRuLWUI4-SG9rwWzBtG",
+      "parent": "fp1lThyBYSsgPjTbwXcBh",
       "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
       "matrix": true,
       "report": true,
@@ -3016,7 +3016,7 @@
       ],
       "rowLabel": "Test Name",
       "columnLabel": "Implementation",
-      "_testId": "urn:uuid:2bf2c966-d97a-4c51-b1cc-83300e3c526d"
+      "_testId": "urn:uuid:8abe9223-8749-454a-8813-986623af528e"
     },
     {
       "title": "JsonSchemaCredential – JSON Schema 2020-12",
@@ -3040,16 +3040,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:2ff00661-e47a-4c85-855f-ed9ff7dbea67",
+              "_testId": "urn:uuid:eb328170-eb47-4593-96cb-06aa7fa91d99",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6545,
+                "_idleStart": 6175,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3058,7 +3058,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
               },
-              "duration": 214,
+              "duration": 206,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3083,16 +3083,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:fb4173df-78b5-4097-9951-b0c8a0187203",
+              "_testId": "urn:uuid:9cdeaf6a-24db-4f9e-8f6a-d1d71fbb56ec",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6762,
+                "_idleStart": 6381,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3101,7 +3101,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 The type property MUST be JsonSchemaCredential."
               },
-              "duration": 218,
+              "duration": 206,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3126,16 +3126,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:a20c0f4c-a369-4d40-afc5-b4ac0793ff51",
+              "_testId": "urn:uuid:8b4b6b02-4fc1-4cb9-b1ae-15ec67688af9",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6978,
+                "_idleStart": 6586,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3144,7 +3144,7 @@
                 "columnId": "tbd",
                 "rowId": "2.2 The credentialSubject property MUST contain two properties: type - the value of which MUST be JsonSchema; jsonSchema - an object which contains a valid JSON Schema"
               },
-              "duration": 279,
+              "duration": 257,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3169,16 +3169,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:639f900b-2d97-4332-994e-7dab77f08324",
+              "_testId": "urn:uuid:69262d00-0b3b-485f-81ec-33bbe47a25fe",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7257,
+                "_idleStart": 6843,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3187,7 +3187,7 @@
                 "columnId": "tbd",
                 "rowId": "2.2 The value of the credentialSchema property MUST always be set to [known json schema]"
               },
-              "duration": 215,
+              "duration": 203,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3212,9 +3212,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:15678688-dc6f-4746-af54-c4a0c55fc2b7",
+              "_testId": "urn:uuid:275a004a-237a-4e0e-8967-ec17f0a702d9",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3225,7 +3225,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7441,
+                "_idleStart": 7020,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3247,16 +3247,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:99f33469-364a-45ec-a203-047f130ba23e",
+              "_testId": "urn:uuid:9e85986c-9bd5-4552-ab21-42a43f10616d",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7479,
+                "_idleStart": 7049,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3265,7 +3265,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
               },
-              "duration": 307,
+              "duration": 234,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3290,16 +3290,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:ed1e331e-f45f-4ee7-92fc-38a23685503e",
+              "_testId": "urn:uuid:916468d2-ff8a-4ccd-afcf-4b0885db89e5",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7780,
+                "_idleStart": 7281,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3308,7 +3308,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
               },
-              "duration": 214,
+              "duration": 205,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3333,16 +3333,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:4649382b-b199-42d6-8c39-09b31f4ac66a",
+              "_testId": "urn:uuid:4f4c6f89-8108-4e65-85c3-86ebbb253a51",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7997,
+                "_idleStart": 7486,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3351,7 +3351,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 184,
+              "duration": 178,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3376,16 +3376,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:36478b78-eb1f-4120-9d5b-ebaa7db58e81",
+              "_testId": "urn:uuid:213f7709-8b18-4452-bd70-001e9d9d08c9",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8183,
+                "_idleStart": 7666,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3394,7 +3394,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 186,
+              "duration": 179,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3419,16 +3419,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "mfYDf0C5Bl_3JerH5gNtB",
+              "parent": "Zzg2EhVSKsMuegOOAkZVz",
               "ctx": null,
-              "_testId": "urn:uuid:33917f17-f553-49a3-ac40-7791bff1f551",
+              "_testId": "urn:uuid:828be0ee-f9be-451f-adc3-7916c0efdf32",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8366,
+                "_idleStart": 7845,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3437,7 +3437,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 183,
+              "duration": 179,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3463,9 +3463,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "mlI0cAd_ZNzJlD28jqgEG",
+          "parent": "vbY4dX1WknlsxdF4C21eC",
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "_testId": "urn:uuid:63bcf9b3-7343-4ff7-9fd3-b1bbf428b82e"
+          "_testId": "urn:uuid:330c8945-bd0b-460a-809d-5145c324262d"
         }
       ],
       "tests": [
@@ -3482,16 +3482,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:2ff00661-e47a-4c85-855f-ed9ff7dbea67",
+          "_testId": "urn:uuid:eb328170-eb47-4593-96cb-06aa7fa91d99",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 6545,
+            "_idleStart": 6175,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3500,7 +3500,7 @@
             "columnId": "tbd",
             "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
           },
-          "duration": 214,
+          "duration": 206,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3525,16 +3525,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:fb4173df-78b5-4097-9951-b0c8a0187203",
+          "_testId": "urn:uuid:9cdeaf6a-24db-4f9e-8f6a-d1d71fbb56ec",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 6762,
+            "_idleStart": 6381,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3543,7 +3543,7 @@
             "columnId": "tbd",
             "rowId": "2.1 The type property MUST be JsonSchemaCredential."
           },
-          "duration": 218,
+          "duration": 206,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3568,16 +3568,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:a20c0f4c-a369-4d40-afc5-b4ac0793ff51",
+          "_testId": "urn:uuid:8b4b6b02-4fc1-4cb9-b1ae-15ec67688af9",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 6978,
+            "_idleStart": 6586,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3586,7 +3586,7 @@
             "columnId": "tbd",
             "rowId": "2.2 The credentialSubject property MUST contain two properties: type - the value of which MUST be JsonSchema; jsonSchema - an object which contains a valid JSON Schema"
           },
-          "duration": 279,
+          "duration": 257,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3611,16 +3611,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:639f900b-2d97-4332-994e-7dab77f08324",
+          "_testId": "urn:uuid:69262d00-0b3b-485f-81ec-33bbe47a25fe",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 7257,
+            "_idleStart": 6843,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3629,7 +3629,7 @@
             "columnId": "tbd",
             "rowId": "2.2 The value of the credentialSchema property MUST always be set to [known json schema]"
           },
-          "duration": 215,
+          "duration": 203,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3654,9 +3654,9 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:15678688-dc6f-4746-af54-c4a0c55fc2b7",
+          "_testId": "urn:uuid:275a004a-237a-4e0e-8967-ec17f0a702d9",
           "_events": {},
           "_eventsCount": 1,
           "cell": {
@@ -3667,7 +3667,7 @@
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 7441,
+            "_idleStart": 7020,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3689,16 +3689,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:99f33469-364a-45ec-a203-047f130ba23e",
+          "_testId": "urn:uuid:9e85986c-9bd5-4552-ab21-42a43f10616d",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 7479,
+            "_idleStart": 7049,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3707,7 +3707,7 @@
             "columnId": "tbd",
             "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
           },
-          "duration": 307,
+          "duration": 234,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3732,16 +3732,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:ed1e331e-f45f-4ee7-92fc-38a23685503e",
+          "_testId": "urn:uuid:916468d2-ff8a-4ccd-afcf-4b0885db89e5",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 7780,
+            "_idleStart": 7281,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3750,7 +3750,7 @@
             "columnId": "tbd",
             "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
           },
-          "duration": 214,
+          "duration": 205,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3775,16 +3775,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:4649382b-b199-42d6-8c39-09b31f4ac66a",
+          "_testId": "urn:uuid:4f4c6f89-8108-4e65-85c3-86ebbb253a51",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 7997,
+            "_idleStart": 7486,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3793,7 +3793,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 184,
+          "duration": 178,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3818,16 +3818,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:36478b78-eb1f-4120-9d5b-ebaa7db58e81",
+          "_testId": "urn:uuid:213f7709-8b18-4452-bd70-001e9d9d08c9",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 8183,
+            "_idleStart": 7666,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3836,7 +3836,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 186,
+          "duration": 179,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3861,16 +3861,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "mfYDf0C5Bl_3JerH5gNtB",
+          "parent": "Zzg2EhVSKsMuegOOAkZVz",
           "ctx": null,
-          "_testId": "urn:uuid:33917f17-f553-49a3-ac40-7791bff1f551",
+          "_testId": "urn:uuid:828be0ee-f9be-451f-adc3-7916c0efdf32",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 8366,
+            "_idleStart": 7845,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -3879,7 +3879,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 183,
+          "duration": 179,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -3905,7 +3905,7 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "04tRuLWUI4-SG9rwWzBtG",
+      "parent": "fp1lThyBYSsgPjTbwXcBh",
       "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
       "matrix": true,
       "report": true,
@@ -3914,7 +3914,7 @@
       ],
       "rowLabel": "Test Name",
       "columnLabel": "Implementation",
-      "_testId": "urn:uuid:ef6dca01-5d3d-4fc8-91e6-fffec770207b"
+      "_testId": "urn:uuid:038e19fc-c156-49d6-9f96-3000392f2f6f"
     },
     {
       "title": "JsonSchemaCredential – JSON Schema Draft-7",
@@ -3938,16 +3938,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:c7d6a08d-d5c9-4378-8a3d-54b98ee2c367",
+              "_testId": "urn:uuid:d282361f-d0e2-45e2-87d1-f974652dbaa4",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8548,
+                "_idleStart": 8027,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3956,7 +3956,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
               },
-              "duration": 214,
+              "duration": 208,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3981,16 +3981,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:fe555179-9f4b-4d35-a2e1-5e8a74e5acf5",
+              "_testId": "urn:uuid:a6a9b4da-9dfd-4221-85fd-84bb0794e22e",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8764,
+                "_idleStart": 8232,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3999,7 +3999,7 @@
                 "columnId": "tbd",
                 "rowId": "2.1 The type property MUST be JsonSchemaCredential."
               },
-              "duration": 216,
+              "duration": 205,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -4024,16 +4024,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:154d147a-fe72-430f-ba69-d2777c1a1cfe",
+              "_testId": "urn:uuid:050b269c-b682-4bab-a5d4-f5fbf578a889",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8981,
+                "_idleStart": 8438,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4042,7 +4042,7 @@
                 "columnId": "tbd",
                 "rowId": "2.2 The credentialSubject property MUST contain two properties: type - the value of which MUST be JsonSchema; jsonSchema - an object which contains a valid JSON Schema"
               },
-              "duration": 278,
+              "duration": 261,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -4067,16 +4067,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:57e50614-6f5c-4a53-9fd8-23109ec2ace4",
+              "_testId": "urn:uuid:2cf5745a-4149-42c1-aee2-d56bad2dab00",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9257,
+                "_idleStart": 8698,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4085,7 +4085,7 @@
                 "columnId": "tbd",
                 "rowId": "2.2 The value of the credentialSchema property MUST always be set to [known json schema]"
               },
-              "duration": 215,
+              "duration": 206,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -4110,9 +4110,9 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:59e39c2a-d451-4259-9e9e-ed9773e1c40e",
+              "_testId": "urn:uuid:e72bc2a5-8375-47ec-b548-93f676c24220",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -4123,7 +4123,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9440,
+                "_idleStart": 8877,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4144,16 +4144,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:bfa33867-f3be-421c-815a-1b066631485d",
+              "_testId": "urn:uuid:53ce646e-cc6e-47c7-a60e-5c5774f99238",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9473,
+                "_idleStart": 8905,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4162,7 +4162,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
               },
-              "duration": 248,
+              "duration": 236,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -4187,16 +4187,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:9440046a-1b9e-4b1e-b572-5ba57786f472",
+              "_testId": "urn:uuid:afd71a6b-10a8-40f0-8ed4-a4a89395c5a8",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9743,
+                "_idleStart": 9141,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4205,7 +4205,7 @@
                 "columnId": "tbd",
                 "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
               },
-              "duration": 238,
+              "duration": 206,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -4230,16 +4230,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:d2baae5c-9862-429d-861d-41366c55af51",
+              "_testId": "urn:uuid:a9fd2298-c0cb-4883-844e-d10525ef38ba",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9963,
+                "_idleStart": 9346,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4248,7 +4248,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 185,
+              "duration": 178,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -4273,16 +4273,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:39ff350e-b00e-4f33-93b8-814b13b674c8",
+              "_testId": "urn:uuid:711479bb-b56b-42ac-9358-b38e76a2c0c3",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 10157,
+                "_idleStart": 9523,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4291,7 +4291,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 194,
+              "duration": 177,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -4316,16 +4316,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-              "parent": "bpTZPiIlPqWtVM3iMHR88",
+              "parent": "W5CY_3h6tqWewgezzhvrQ",
               "ctx": null,
-              "_testId": "urn:uuid:f6b0d840-1105-419d-a5dd-e42e733dd653",
+              "_testId": "urn:uuid:f05d59d1-37db-42ac-a491-a082ee63c7e0",
               "_events": {},
               "_eventsCount": 1,
               "timer": {
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 10339,
+                "_idleStart": 9703,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4334,7 +4334,7 @@
                 "columnId": "tbd",
                 "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
               },
-              "duration": 182,
+              "duration": 178,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -4360,9 +4360,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "pbf5aMF7Gk4fjF01WBd88",
+          "parent": "83DXLcTgcGjAf2a2CVtKb",
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "_testId": "urn:uuid:b53c7303-8b58-4924-8eca-7dfd0958bf20"
+          "_testId": "urn:uuid:00b93399-96a6-4d88-84b3-a8d4e7fdcb03"
         }
       ],
       "tests": [
@@ -4379,16 +4379,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:c7d6a08d-d5c9-4378-8a3d-54b98ee2c367",
+          "_testId": "urn:uuid:d282361f-d0e2-45e2-87d1-f974652dbaa4",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 8548,
+            "_idleStart": 8027,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4397,7 +4397,7 @@
             "columnId": "tbd",
             "rowId": "2.1 ID - The value MUST be a URL that identifies the schema associated with the verifiable credential."
           },
-          "duration": 214,
+          "duration": 208,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4422,16 +4422,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:fe555179-9f4b-4d35-a2e1-5e8a74e5acf5",
+          "_testId": "urn:uuid:a6a9b4da-9dfd-4221-85fd-84bb0794e22e",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 8764,
+            "_idleStart": 8232,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4440,7 +4440,7 @@
             "columnId": "tbd",
             "rowId": "2.1 The type property MUST be JsonSchemaCredential."
           },
-          "duration": 216,
+          "duration": 205,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4465,16 +4465,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:154d147a-fe72-430f-ba69-d2777c1a1cfe",
+          "_testId": "urn:uuid:050b269c-b682-4bab-a5d4-f5fbf578a889",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 8981,
+            "_idleStart": 8438,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4483,7 +4483,7 @@
             "columnId": "tbd",
             "rowId": "2.2 The credentialSubject property MUST contain two properties: type - the value of which MUST be JsonSchema; jsonSchema - an object which contains a valid JSON Schema"
           },
-          "duration": 278,
+          "duration": 261,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4508,16 +4508,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:57e50614-6f5c-4a53-9fd8-23109ec2ace4",
+          "_testId": "urn:uuid:2cf5745a-4149-42c1-aee2-d56bad2dab00",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 9257,
+            "_idleStart": 8698,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4526,7 +4526,7 @@
             "columnId": "tbd",
             "rowId": "2.2 The value of the credentialSchema property MUST always be set to [known json schema]"
           },
-          "duration": 215,
+          "duration": 206,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4551,9 +4551,9 @@
           "_currentRetry": 0,
           "pending": true,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:59e39c2a-d451-4259-9e9e-ed9773e1c40e",
+          "_testId": "urn:uuid:e72bc2a5-8375-47ec-b548-93f676c24220",
           "_events": {},
           "_eventsCount": 1,
           "cell": {
@@ -4564,7 +4564,7 @@
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 9440,
+            "_idleStart": 8877,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4585,16 +4585,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:bfa33867-f3be-421c-815a-1b066631485d",
+          "_testId": "urn:uuid:53ce646e-cc6e-47c7-a60e-5c5774f99238",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 9473,
+            "_idleStart": 8905,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4603,7 +4603,7 @@
             "columnId": "tbd",
             "rowId": "3.1.1 The $id MUST be present and its value MUST represent a valid URI-reference"
           },
-          "duration": 248,
+          "duration": 236,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4628,16 +4628,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:9440046a-1b9e-4b1e-b572-5ba57786f472",
+          "_testId": "urn:uuid:afd71a6b-10a8-40f0-8ed4-a4a89395c5a8",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 9743,
+            "_idleStart": 9141,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4646,7 +4646,7 @@
             "columnId": "tbd",
             "rowId": "3.1.2, 4 The $schema property MUST be present in each schema"
           },
-          "duration": 238,
+          "duration": 206,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4671,16 +4671,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:d2baae5c-9862-429d-861d-41366c55af51",
+          "_testId": "urn:uuid:a9fd2298-c0cb-4883-844e-d10525ef38ba",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 9963,
+            "_idleStart": 9346,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4689,7 +4689,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Success) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 185,
+          "duration": 178,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4714,16 +4714,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:39ff350e-b00e-4f33-93b8-814b13b674c8",
+          "_testId": "urn:uuid:711479bb-b56b-42ac-9358-b38e76a2c0c3",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 10157,
+            "_idleStart": 9523,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4732,7 +4732,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Failure) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 194,
+          "duration": 177,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4757,16 +4757,16 @@
           "_currentRetry": 0,
           "pending": false,
           "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
-          "parent": "bpTZPiIlPqWtVM3iMHR88",
+          "parent": "W5CY_3h6tqWewgezzhvrQ",
           "ctx": null,
-          "_testId": "urn:uuid:f6b0d840-1105-419d-a5dd-e42e733dd653",
+          "_testId": "urn:uuid:f05d59d1-37db-42ac-a491-a082ee63c7e0",
           "_events": {},
           "_eventsCount": 1,
           "timer": {
             "_idleTimeout": -1,
             "_idlePrev": null,
             "_idleNext": null,
-            "_idleStart": 10339,
+            "_idleStart": 9703,
             "_onTimeout": null,
             "_repeat": null,
             "_destroyed": true
@@ -4775,7 +4775,7 @@
             "columnId": "tbd",
             "rowId": "4.2 (Indeterminate) Validation MUST result in one of the following three possible outcomes: success, failure, or indeterminate."
           },
-          "duration": 182,
+          "duration": 178,
           "state": "failed",
           "err": {
             "name": "AssertionError",
@@ -4801,7 +4801,7 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "04tRuLWUI4-SG9rwWzBtG",
+      "parent": "fp1lThyBYSsgPjTbwXcBh",
       "file": "/home/runner/work/vc-json-schema-test-suite/vc-json-schema-test-suite/tests/jsonschemacredential.js",
       "matrix": true,
       "report": true,
@@ -4810,7 +4810,7 @@
       ],
       "rowLabel": "Test Name",
       "columnLabel": "Implementation",
-      "_testId": "urn:uuid:d9ecb02b-3b0b-4a29-9424-09533e9b8eae"
+      "_testId": "urn:uuid:d6d22c13-fc6c-48a9-bea1-1d854934f803"
     }
   ],
   "tests": [],
@@ -4834,5 +4834,5 @@
     ]
   },
   "_eventsCount": 1,
-  "_testId": "urn:uuid:3ee31653-8ff8-4a9f-a162-23542118038f"
+  "_testId": "urn:uuid:67e9b519-c757-4716-a327-902e519dc059"
 }
